@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy — Lumina Reading App</title>
+    <style>
+      :root {
+        --bg: #ffffff;
+        --surface: #f5f5f7;
+        --text: #1c1c1e;
+        --muted: #636366;
+        --border: rgba(0, 0, 0, 0.08);
+        --accent: #0071e3;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family: 'Segoe UI Variable Text', 'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.7;
+        -webkit-font-smoothing: antialiased;
+      }
+      header {
+        border-bottom: 1px solid var(--border);
+        background: rgba(255, 255, 255, 0.9);
+      }
+      .nav {
+        max-width: 780px;
+        margin: 0 auto;
+        padding: 14px 24px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-weight: 600;
+        font-size: 15px;
+        color: var(--text);
+        text-decoration: none;
+      }
+      .brand img {
+        width: 28px;
+        height: 28px;
+        border-radius: 6px;
+      }
+      main {
+        max-width: 780px;
+        margin: 0 auto;
+        padding: 48px 24px 80px;
+      }
+      h1 {
+        font-size: 32px;
+        letter-spacing: -0.02em;
+        margin: 0 0 8px;
+      }
+      .meta {
+        color: var(--muted);
+        font-size: 14px;
+        margin-bottom: 32px;
+      }
+      h2 {
+        font-size: 20px;
+        margin: 32px 0 10px;
+      }
+      p,
+      li {
+        font-size: 15px;
+        color: #2c2c2e;
+      }
+      ul {
+        padding-left: 20px;
+      }
+      .callout {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        padding: 16px 20px;
+        margin: 20px 0;
+        font-size: 14.5px;
+      }
+      a {
+        color: var(--accent);
+      }
+      footer {
+        border-top: 1px solid var(--border);
+        padding: 24px;
+        text-align: center;
+        font-size: 13px;
+        color: var(--muted);
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="nav">
+        <a class="brand" href="./">
+          <img src="./logo.png" alt="Lumina Reading App logo" />
+          <span>Lumina Reading App</span>
+        </a>
+        <a href="./" style="font-size: 14px; text-decoration: none">Back to Home</a>
+      </div>
+    </header>
+
+    <main>
+      <h1>Privacy Policy</h1>
+      <p class="meta">Effective Date: December 30, 2026 &middot; Publisher: Umair Abbasi</p>
+
+      <div class="callout">
+        <strong>Summary:</strong> Lumina Reading App is a local-first Windows desktop e-reader. We
+        do not operate developer-owned servers that collect, track, sell, or store your books,
+        highlights, notes, or personal data.
+      </div>
+
+      <h2>1. Local Data Stored on Your Device</h2>
+      <p>
+        By default, all data you create or import in Lumina Reading App—including EPUB and PDF
+        files, extracted cover thumbnails, reading positions, bookmarks, highlights, notes, theme
+        and typography preferences, and your offline dictionary cache—is stored locally on your
+        Windows device inside the application's local data directory.
+      </p>
+
+      <h2>2. Optional Cloud Sync (Microsoft OneDrive &amp; Google Drive)</h2>
+      <p>
+        Cloud sign-in is completely optional. If you choose to sign in using your Microsoft or
+        Google account to sync your library across devices:
+      </p>
+      <ul>
+        <li>
+          <strong>Microsoft Sign-In &amp; OneDrive:</strong> Lumina requests only your basic
+          profile (<code>User.Read</code>, <code>openid</code>, <code>profile</code>), offline
+          refresh access (<code>offline_access</code>), and access solely to its own isolated
+          OneDrive application folder (<code>Files.ReadWrite.AppFolder</code>). Lumina cannot view,
+          modify, or access any other files in your OneDrive.
+        </li>
+        <li>
+          <strong>Google Sign-In &amp; Google Drive:</strong> Lumina requests only your basic
+          profile (<code>openid</code>, <code>email</code>, <code>profile</code>) and access solely
+          to its own hidden Google Drive application data folder
+          (<code>https://www.googleapis.com/auth/drive.appdata</code>). Lumina cannot view, modify,
+          or access any other files in your Google Drive.
+        </li>
+        <li>
+          <strong>Direct Device-to-Cloud Storage:</strong> Synced files, settings, bookmarks,
+          highlights, and notes are transferred directly between your device and your own Microsoft
+          OneDrive or Google Drive account. No intermediary publisher servers receive your files or
+          credentials.
+        </li>
+        <li>
+          <strong>Local Token Security:</strong> OAuth access and refresh tokens are encrypted on
+          your device using Windows OS-level encryption (DPAPI) and are removed immediately if you
+          sign out.
+        </li>
+      </ul>
+
+      <h2>3. Google API Services User Data Policy (Limited Use)</h2>
+      <p>
+        Lumina Reading App's use and transfer to any other app of information received from Google
+        APIs will adhere to the
+        <a
+          href="https://developers.google.com/terms/api-services-user-data-policy"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Google API Services User Data Policy</a
+        >, including the Limited Use requirements. We do not use Google user data for advertising,
+        analytics, profiling, or AI/ML model training, and we never sell or share user data with
+        third parties.
+      </p>
+
+      <h2>4. Dictionary Lookups &amp; On-Device OCR</h2>
+      <ul>
+        <li>
+          <strong>Smart Dictionary:</strong> When you look up a word that is not already in your
+          local offline cache, Lumina sends only that single word to the public Free Dictionary API
+          (<code>api.dictionaryapi.dev</code>) to retrieve phonetics and definitions, then caches
+          the result locally. No user identifiers or surrounding document text are sent.
+        </li>
+        <li>
+          <strong>Scanned PDF OCR:</strong> Optical Character Recognition runs 100% locally on your
+          device using <code>tesseract.js</code>. Scanned pages and images are never uploaded to
+          external OCR servers.
+        </li>
+      </ul>
+
+      <h2>5. Data Control, Retention &amp; Deletion</h2>
+      <p>You remain in complete control of your data at all times:</p>
+      <ul>
+        <li>Remove individual books, bookmarks, or highlights directly inside Lumina.</li>
+        <li>
+          Sign out inside the Lumina Cloud Sync menu to immediately delete locally stored OAuth
+          tokens.
+        </li>
+        <li>
+          Revoke Lumina's cloud permissions at any time from your
+          <a
+            href="https://myaccount.google.com/permissions"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Google Account Permissions</a
+          >
+          or
+          <a
+            href="https://account.live.com/consent/Manage"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Microsoft Account App Permissions</a
+          >
+          settings.
+        </li>
+      </ul>
+
+      <h2>6. Contact Us</h2>
+      <p>
+        If you have any questions about this Privacy Policy or Lumina Reading App, please contact
+        Umair Abbasi at
+        <a href="mailto:umairabbasi63@gmail.com">umairabbasi63@gmail.com</a>.
+      </p>
+    </main>
+
+    <footer>&copy; 2026 Umair Abbasi &middot; Lumina Reading App</footer>
+  </body>
+</html>

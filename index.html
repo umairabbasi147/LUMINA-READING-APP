@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lumina Reading App — Modern Windows 11 E-Reader</title>
+    <meta
+      name="description"
+      content="Lumina Reading App is a minimalist, Apple Books-inspired Windows 11 e-reader for EPUB and PDF books with 2-page spread reading, smart dictionary, local OCR, and optional cloud sync."
+    />
+    <style>
+      :root {
+        --bg: #ffffff;
+        --surface: #f5f5f7;
+        --text: #1c1c1e;
+        --muted: #636366;
+        --border: rgba(0, 0, 0, 0.08);
+        --accent: #0071e3;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family: 'Segoe UI Variable Text', 'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+      }
+      header {
+        position: sticky;
+        top: 0;
+        backdrop-filter: blur(20px);
+        background: rgba(255, 255, 255, 0.85);
+        border-bottom: 1px solid var(--border);
+      }
+      .nav {
+        max-width: 980px;
+        margin: 0 auto;
+        padding: 14px 24px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-weight: 600;
+        font-size: 16px;
+        color: var(--text);
+        text-decoration: none;
+      }
+      .brand img {
+        width: 30px;
+        height: 30px;
+        border-radius: 7px;
+      }
+      .nav-links a {
+        color: var(--muted);
+        text-decoration: none;
+        font-size: 14px;
+        margin-left: 20px;
+        font-weight: 500;
+      }
+      .nav-links a:hover {
+        color: var(--accent);
+      }
+      main {
+        max-width: 980px;
+        margin: 0 auto;
+        padding: 72px 24px 80px;
+      }
+      .hero {
+        text-align: center;
+        max-width: 680px;
+        margin: 0 auto 64px;
+      }
+      .hero img {
+        width: 84px;
+        height: 84px;
+        border-radius: 20px;
+        box-shadow: 0 18px 40px -12px rgba(0, 113, 227, 0.35);
+        margin-bottom: 24px;
+      }
+      h1 {
+        font-size: clamp(32px, 5vw, 48px);
+        line-height: 1.12;
+        letter-spacing: -0.025em;
+        margin: 0 0 16px;
+      }
+      .subtitle {
+        font-size: 18px;
+        color: var(--muted);
+        margin: 0 0 28px;
+      }
+      .cta-row {
+        display: flex;
+        gap: 12px;
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        padding: 12px 24px;
+        border-radius: 999px;
+        font-size: 15px;
+        font-weight: 600;
+        text-decoration: none;
+        transition: opacity 0.15s ease;
+      }
+      .btn-primary {
+        background: var(--accent);
+        color: #ffffff;
+      }
+      .btn-secondary {
+        background: var(--surface);
+        color: var(--text);
+        border: 1px solid var(--border);
+      }
+      .btn:hover {
+        opacity: 0.9;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 20px;
+      }
+      .card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        padding: 24px;
+      }
+      .card h3 {
+        margin: 0 0 8px;
+        font-size: 17px;
+      }
+      .card p {
+        margin: 0;
+        font-size: 14.5px;
+        color: var(--muted);
+      }
+      footer {
+        border-top: 1px solid var(--border);
+        padding: 28px 24px;
+        text-align: center;
+        font-size: 13.5px;
+        color: var(--muted);
+      }
+      footer a {
+        color: var(--accent);
+        text-decoration: none;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="nav">
+        <a class="brand" href="./">
+          <img src="./logo.png" alt="Lumina Reading App logo" />
+          <span>Lumina Reading App</span>
+        </a>
+        <nav class="nav-links">
+          <a href="#features">Features</a>
+          <a href="./privacy.html">Privacy Policy</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <img src="./logo.png" alt="Lumina Reading App" />
+        <h1>A calm, high-craft e-reader for Windows 11.</h1>
+        <p class="subtitle">
+          Read EPUB and PDF books in a realistic 2-page spread with Pure White, Sepia, and True Dark
+          themes, instant dictionary lookups, local OCR for scanned PDFs, and private cloud sync.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#features">Explore Features</a>
+          <a class="btn btn-secondary" href="./privacy.html">Privacy Policy</a>
+        </div>
+      </section>
+
+      <section id="features" class="grid">
+        <div class="card">
+          <h3>2-Page Spread &amp; Precision Zoom</h3>
+          <p>
+            Enjoy realistic side-by-side book spreads or switch to single-page view with smooth
+            custom zoom (50%–250%), keyboard shortcuts, and effortless navigation.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Pure White, Sepia &amp; True Dark</h3>
+          <p>
+            Switch themes seamlessly across both the minimalist Windows 11 interface and rendered
+            EPUB and PDF pages for comfortable day or night reading.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Highlights, Notes &amp; Bookmarks</h3>
+          <p>
+            Highlight passages in multiple colors, attach personal notes, bookmark pages, and jump
+            through nested Tables of Contents with ease.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Smart Dictionary &amp; Offline Cache</h3>
+          <p>
+            Double-click any word for instant phonetics, pronunciation audio, and definitions, cached
+            locally so previously viewed words work offline.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Local Scanned-PDF OCR</h3>
+          <p>
+            Built-in on-device OCR detects scanned PDFs and lets you click or drag over any word to
+            recognize text and open instant dictionary definitions privately.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Private Cloud Sync</h3>
+          <p>
+            Optionally sign in with Microsoft or Google to sync your library, reading progress,
+            highlights, notes, bookmarks, and preferences using your own private app folder.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        &copy; 2026 Umair Abbasi &middot; Lumina Reading App &middot;
+        <a href="./privacy.html">Privacy Policy</a> &middot;
+        <a href="mailto:umairabbasi63@gmail.com">Support</a>
+      </p>
+    </footer>
+  </body>
+</html>
